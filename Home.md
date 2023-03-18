@@ -8,6 +8,6 @@ Esta es una aplicación pensada principalmente para los amantes de la fotografí
 
 # Enlaces:
 
-* Entregable
+* [[nameofwikipage|Link Text]]Entregable
 * Guía de estilo de programación
 * Reglas de programación
