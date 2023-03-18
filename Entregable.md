@@ -15,5 +15,6 @@ El proyecto consiste en una pagina web donde los amantes a la fotografía podrá
 
 4. Diagrama de arquitectura
 
-![DiagramaArquitecturaProyectoTIS](https://user-images.githubusercontent.com/68928376/220124929-fba32cd4-1352-4e11-a19b-8c9faec431b1.png)
+![DiagramaArquitecturaProyectoTIS](https://user-images.githubusercontent.com/68928376/226144954-bcd07fdd-9a22-44fe-92eb-836156e6306d.png)
+
 
