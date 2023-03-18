@@ -8,6 +8,6 @@ Esta es una aplicación pensada principalmente para los amantes de la fotografí
 
 # Enlaces:
 
-* [[nameofwikipage|Link Text]]Entregable
+* [[[nameofwikipage](https://github.com/tmarina1/TISproject/wiki/Entregable)|Entregable]]
 * Guía de estilo de programación
 * Reglas de programación
