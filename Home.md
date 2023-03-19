@@ -12,3 +12,4 @@ Esta es una aplicación pensada principalmente para los amantes de la fotografí
 * [[Guía de estilos de programación](https://github.com/tmarina1/TISproject/wiki/Gu%C3%ADa-de-estilo-de-programaci%C3%B3n)]
 * [[Reglas de programación](https://github.com/tmarina1/TISproject/wiki/Reglas-de-programaci%C3%B3n)]
 * [[Funcionalidades interesantes](https://github.com/tmarina1/TISproject/wiki/Funcionalidades-interesantes)]
+* [[Pantallazos](https://github.com/tmarina1/TISproject/wiki/Pantallazos)]
