@@ -6,3 +6,5 @@
 ![image](https://user-images.githubusercontent.com/68928376/226149187-7f12c1ed-f5b3-433f-b4f5-607aa71f7cfa.png)
 
 ## 3.
+
+![image](https://user-images.githubusercontent.com/68928376/227738496-474d917e-a694-4910-ae83-a5db69613d5c.png)
