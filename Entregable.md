@@ -9,8 +9,7 @@ El proyecto consiste en una pagina web donde los amantes a la fotografía podrá
 
 # 3. Diagrama de clases
 
-![DiagramaDeClasesPaginaWeb](https://user-images.githubusercontent.com/68928376/227737863-4d19b245-8ae0-4deb-af2d-fa406b85bae5.png)
-
+![DiagramaDeClasesPaginaWeb](https://user-images.githubusercontent.com/68928376/228075207-e00ea5a0-a4a5-4b6b-a7e1-c50fd8fda020.png)
 
 # 4. Diagrama de arquitectura
 
