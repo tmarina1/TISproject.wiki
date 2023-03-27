@@ -1,1 +1,1 @@
-En el proyecto se utiliza Laravel Pint como guía de estilo para su uso utilice el comando ./vendor/'bin'/Pint y con esto le aplicaran los estilos definidos por Laravel Pint.
+En el proyecto se utiliza Laravel Pint como guía de estilo para su uso utilice el comando ./vendor/'bin/Pint y con esto le aplicaran los estilos definidos por Laravel Pint.
