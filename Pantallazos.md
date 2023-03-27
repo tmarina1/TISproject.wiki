@@ -3,7 +3,7 @@
 
 ## 2. Sección de administrador
 
-![image](https://user-images.githubusercontent.com/68928376/226149187-7f12c1ed-f5b3-433f-b4f5-607aa71f7cfa.png)
+![image](https://user-images.githubusercontent.com/68928376/227975648-c6457310-77cb-466d-8244-bc62feb95c73.png)
 
 ## 3.
 
