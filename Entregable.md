@@ -9,10 +9,7 @@ El proyecto consiste en una página web donde los amantes a la fotografía podr�
 
 # 3. Diagrama de clases
 
-![diagramaDeClasesPointAndShoot drawio](https://user-images.githubusercontent.com/68928376/228412002-a66b195b-445c-44c7-b026-6b27895b2778.png)
-
-
-![DiagramaDeClasesPaginaWeb](https://user-images.githubusercontent.com/68928376/228075207-e00ea5a0-a4a5-4b6b-a7e1-c50fd8fda020.png)
+![diagramaDeClasesPointAndShoot drawio (1)](https://user-images.githubusercontent.com/68928376/228414647-29ae6e41-f6e3-4f7d-862d-06fac2d2a234.png)
 
 # 4. Diagrama de arquitectura
 
