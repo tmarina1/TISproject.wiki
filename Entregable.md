@@ -15,7 +15,7 @@ El proyecto consiste en una página web donde los amantes a la fotografía podr�
 
 ![DiagramaArquitectura-Page-2 drawio](https://github.com/tmarina1/TISproject/assets/68928376/8c9e96d9-36bc-4291-82c0-0405c54df011)
 
-# 5 Test
+# 5. Test
 
 ![image](https://github.com/tmarina1/TISproject/assets/68928376/ab5e882d-613f-4df1-ba8f-c60ef4f5e5f8)
 
